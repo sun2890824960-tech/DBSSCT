@@ -1,2 +1,3 @@
 # DBSSCT
-Source code and Index file divided into ten times
+Code
+Ten split-index files
