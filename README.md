@@ -1,2 +1,2 @@
 # DBSSCT
-源码，十次划分的索引文件
+Source code and Index file divided into ten times
