@@ -1,3 +1,2 @@
 # DBSSCT
-Code
-Ten split-index files
+Code and Ten split-index files
